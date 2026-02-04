@@ -17,8 +17,11 @@ From the project root:
 
 
 ```bash
+    #example data for cmd line
+    #user id = '18085'
+    #airbnb/seattle_reviews/reviews.csv'
 
-python triangle\_closing.py airbnb/seattle\_reviews/reviews.csv 18085
+python triangle_closing.py airbnb/seattle_reviews/reviews.csv 18085
 
 
 
