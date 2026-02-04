@@ -6,6 +6,19 @@ This script recommends Airbnb listings using a triangle-closing
 
 network method based on co-review behavior.
 
+The algorithm follows this pipeline:
+
+Identify user listings
+-Find all listings reviewed by the target user.
+
+Find fellow travelers
+-Identify other users who reviewed any of the same listings.
+
+Close triangles
+-Count which other listings those users reviewed.
+
+Rank recommendations
+-Listings are scored by how many mutual users connect to them.
 
 
 \## How to Run
